@@ -1,16 +1,18 @@
-## Hi there 👋
+# Jarim Natan Balesini
 
-<!--
-**JBale451/JBale451** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Quantitative Finance & Financial Markets at the University of Pavia, interested in private banking, wealth and asset management, portfolio/advisory support, financial risk and investment research.
 
-Here are some ideas to get you started:
+My background combines financial statement analysis, markets and quantitative methods. I previously interned at PwC Italy in Audit & Sustainability and hold the Bloomberg Market Concepts certificate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **Financial Copilot** — multimodal financial analysis with Python and Gemini Vision.
+- **Serie A Decision Support System** — statistical learning and R Shiny dashboard for match prediction and scenario simulation.
+
+## Tools
+
+Python · R · Matlab · SQL · Excel · Salesforce · Bloomberg
+
+## Links
+
+LinkedIn: https://www.linkedin.com/in/jarim-balesini/
